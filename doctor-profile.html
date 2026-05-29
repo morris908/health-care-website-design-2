@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Profile - SIRVI Neuro & ENT Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Header -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div>
+                    <a href="tel:+914012345678"><i class="fas fa-phone"></i>+91 40 1234 5678</a>
+                    <a href="mailto:care@cureclinic.in"><i class="fas fa-envelope"></i>care@cureclinic.in</a>
+                    <span class="emergency"><i class="fas fa-ambulance"></i>Emergency: +91 98765 43210</span>
+                </div>
+                <div class="top-bar-right">
+                    <div class="socials-dropdown">
+                        <button class="socials-drop-btn">
+                            <i class="fas fa-share-alt"></i> Socials <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="socials-drop-content" id="socialsDropdown">
+                            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+                            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i> Twitter</a>
+                            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                            <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section class="container">
+        <div class="profile-container">
+            <div class="profile-sidebar">
+                <div class="profile-img-large">
+                    <i class="fas fa-user-doctor"></i>
+                </div>
+                <h2 id="doc-name">Doctor Name</h2>
+                <p id="doc-role" class="role" style="color: var(--primary); font-weight: 600; margin-bottom: 20px;">Specialization</p>
+                <div class="doctor-meta" style="border: none; margin-bottom: 20px; flex-direction: column; align-items: center; gap: 10px;">
+                    <span id="doc-exp"><i class="fas fa-clock"></i> Experience: X Years</span>
+                </div>
+                <a href="index.html" class="btn" style="width: 100%; text-align: center; display: block;">Back to Home</a>
+            </div>
+            <div class="profile-details">
+                <div class="detail-section">
+                    <h3><i class="fas fa-certificate"></i> Qualifications & Specialization</h3>
+                    <ul class="credentials-list" id="doc-quals">
+                        <li><i class="fas fa-check-circle"></i> Loading...</li>
+                    </ul>
+                </div>
+                <div class="detail-section">
+                    <h3><i class="fas fa-award"></i> Certifications & Memberships</h3>
+                    <ul class="credentials-list" id="doc-certs">
+                        <li><i class="fas fa-check-circle"></i> Loading...</li>
+                    </ul>
+                </div>
+                <div class="detail-section">
+                    <h3><i class="fas fa-user"></i> Personal Introduction</h3>
+                    <p id="doc-intro">Loading professional introduction...</p>
+                </div>
+                <div class="detail-section" style="text-align: center; margin-top: 40px;">
+                    <a href="javascript:void(0)" class="btn" onclick="openAppointmentModal()">Book an Appointment Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Modal -->
+    <section class="appointment-section modal-overlay" id="book">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeAppointmentModal()" aria-label="Close"><i class="fas fa-times"></i></button>
+            <div class="container" style="padding: 40px 20px;">
+                <div class="section-title" style="margin-bottom: 30px;">
+                    <h2>Book an Appointment</h2>
+                    <p>Schedule your visit with our specialists in just a few steps</p>
+                </div>
+                <form class="appointment-form" id="appointmentForm" novalidate style="box-shadow: none; border: none; background: transparent; padding: 0;">
+                    <div class="success-banner" id="successBanner">
+                        <i class="fas fa-check-circle"></i> Your appointment request has been submitted successfully!
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                            <div class="error-msg" id="error-fullName">Please enter a valid name (at least 3 letters).</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+                            <div class="error-msg" id="error-phone">Please enter a valid 10-digit phone number.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com">
+                            <div class="error-msg" id="error-email">Please enter a valid email address.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="appDate">Preferred Date *</label>
+                            <input type="date" id="appDate" name="appDate">
+                            <div class="error-msg" id="error-appDate">Please select a future date.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="appTime">Preferred Time * <span class="hours-label">(Mon-Sat: 9AM-8PM &nbsp;|&nbsp; Sun: 10AM-2PM)</span></label>
+                            <select id="appTime" name="appTime" disabled>
+                                <option value="" disabled selected>Select date first to view slots</option>
+                            </select>
+                            <div class="working-hours-note" id="timeNote">Choose a date to see available 30-minute time slots.</div>
+                            <div class="error-msg" id="error-appTime">Please select a time.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="doctor">Preferred Doctor</label>
+                            <select id="doctor" name="doctor">
+                                <option value="" disabled selected>Select a doctor</option>
+                                <option value="neuro">Dr. [Husband Name] - Neurosurgeon</option>
+                                <option value="ent">Dr. [Wife Name] - ENT Surgeon</option>
+                                <option value="any">Any Available Doctor</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="symptoms">Symptoms / Reason for Visit *</label>
+                        <textarea id="symptoms" name="symptoms" maxlength="500" placeholder="Briefly describe your symptoms or reason for the visit..."></textarea>
+                        <div style="text-align: right; font-size: 0.8rem; color: var(--text-light); margin-top: 4px;">
+                            <span id="symptoms-count">0</span> / 500 characters
+                        </div>
+                        <div class="error-msg" id="error-symptoms">Please describe your symptoms (10-500 characters).</div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; padding: 14px; font-size: 1rem;">
+                        <i class="fas fa-paper-plane"></i> Request Appointment
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const doctors = {
+            rajesh: {
+                name: "Dr. Rajesh Kumar",
+                role: "Consultant Neurosurgeon",
+                exp: "15+ Years",
+                quals: ["MBBS", "MS", "MCh (Neurosurgery)", "Fellowship in Neuro-interventional Radiology"],
+                certs: ["Member of Indian Neurosurgical Society", "Fellow of the World Federation of Neurological Surgeons", "Gold Medalist in General Surgery"],
+                intro: "With a passion for improving patient quality of life, Dr. Rajesh believes in a holistic approach to neurological care. By focusing on non-surgical rehabilitative techniques and precision diagnostics, he ensures that patients receive the safest and most effective treatment possible. Outside the clinic, he is a dedicated mentor to medical students and an active researcher in neuro-plasticity."
+            },
+            anitha: {
+                name: "Dr. Anitha Rao",
+                role: "Consultant ENT Surgeon",
+                exp: "12+ Years",
+                quals: ["MBBS", "MS (ENT)", "Fellowship in Rhinology and Skull Base Surgery"],
+                certs: ["Member of Association of Otolaryngologists of India", "Certified Specialist in Endoscopic Sinus Surgery", "Board Certified ENT Surgeon"],
+                intro: "Dr. Anitha is dedicated to providing compassionate care for ear, nose, and throat disorders. Her philosophy focuses on the 'human touch' in medicine—listening to the patient's story before the symptoms. She specializes in minimally invasive techniques that reduce recovery time and improve patient outcomes, ensuring that every person who walks into her clinic feels heard and cared for."
+            }
+        };
+
+        const params = new URLSearchParams(window.location.search);
+        const id = params.get('id');
+        const doc = doctors[id];
+
+        if (doc) {
+            document.getElementById('doc-name').textContent = doc.name;
+            document.getElementById('doc-role').textContent = doc.role;
+            document.getElementById('doc-exp').innerHTML = '<i class="fas fa-clock"></i> Experience: ' + doc.exp;
+            document.getElementById('doc-intro').textContent = doc.intro;
+            
+            document.getElementById('doc-quals').innerHTML = doc.quals.map(q => '<li><i class="fas fa-check-circle"></i> ' + q + '</li>').join('');
+            document.getElementById('doc-certs').innerHTML = doc.certs.map(c => '<li><i class="fas fa-check-circle"></i> ' + c + '</li>').join('');
+        } else {
+            window.location.href = 'index.html';
+        }
+    </script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,360 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIRVI Neuro & ENT Center - Hyderabad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+<body>
+    <!-- Top Header -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div>
+                    <a href="tel:+914012345678"><i class="fas fa-phone"></i>+91 40 1234 5678</a>
+                    <a href="mailto:care@cureclinic.in"><i class="fas fa-envelope"></i>care@cureclinic.in</a>
+                    <span class="emergency"><i class="fas fa-ambulance"></i>Emergency: +91 98765 43210</span>
+                </div>
+                     <div class="top-bar-right">
+                         <div class="socials-dropdown">
+                             <button class="socials-drop-btn">
+                                 <i class="fas fa-share-alt"></i> Socials <i class="fas fa-chevron-down"></i>
+                             </button>
+                             <div class="socials-drop-content" id="socialsDropdown">
+                                 <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i> Facebook</a>
+                                 <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i> Instagram</a>
+                                 <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i> Twitter</a>
+                                 <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+                                 <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+                             </div>
+                         </div>
+                     </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo" style="text-decoration: none; color: inherit; display: flex; align-items: center; gap: 12px;">
+                    <div class="logo-icon" style="display: flex; align-items: center; justify-content: center; width: 45px; height: 45px; background: #9b81b5; border-radius: 10px; color: white; font-size: 1.5rem; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="logo-text">
+                        <h1 style="margin: 0; line-height: 1; font-size: 1.5rem;">SIRVI</h1>
+                        <span style="font-size: 0.7rem; letter-spacing: 1px;">NEURO & ENT CENTER</span>
+                    </div>
+                </a>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#doctors">Doctors</a></li>
+                        <li><a href="javascript:void(0)" onclick="openAppointmentModal()">Book an Appointment</a></li>
+                    <li><a href="#about">Testimonials</a></li>
+                </ul>
+                <div class="mobile-menu" onclick="toggleMenu()">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <p class="tagline">Expert Care, Compassionate Healing</p>
+                <h2>Leading Medical Specialists in Hyderabad</h2>
+                <p>Experience world-class non-surgical neurological and ENT care from our dedicated team of specialists. Your health is our priority at SIRVI Neuro & ENT Center.</p>
+                <div class="hero-buttons">
+                    <a href="javascript:void(0)" class="btn" onclick="openAppointmentModal()">Book Appointment</a>
+                    <a href="#about" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-placeholder">
+                    <i class="fas fa-user-doctor" style="font-size: 4rem; margin-bottom: 15px;"></i><br>
+                    Doctor Image Placeholder
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Services & Treatments</h2>
+                <p>Comprehensive non-surgical medical care tailored to your needs</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Neurology Consultation</h3>
+                    <p>Expert diagnosis and management of neurological disorders including migraines, epilepsy, and neuropathy.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-ear-listen"></i></div>
+                    <h3>ENT Examination</h3>
+                    <p>Complete ear, nose, and throat assessments including hearing tests and allergy management.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-wave-square"></i></div>
+                    <h3>EEG & Nerve Studies</h3>
+                    <p>Non-invasive diagnostic testing for brain activity and peripheral nerve function.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-head-side-cough"></i></div>
+                    <h3>Sinus & Allergy Care</h3>
+                    <p>Medical management of chronic sinusitis, allergic rhinitis, and respiratory conditions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-dna"></i></div>
+                    <h3>Vertigo & Balance Therapy</h3>
+                    <p>Specialized treatment for dizziness, BPPV, and vestibular rehabilitation programs.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
+                    <h3>Preventive Health Screening</h3>
+                    <p>Regular health check-ups, lifestyle counseling, and chronic disease monitoring.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-comment-medical"></i></div>
+                    <h3>Headache & Pain Management</h3>
+                    <p>Comprehensive non-surgical approaches to chronic headaches and neurological pain.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon"><i class="fas fa-lungs"></i></div>
+                    <h3>Sleep & Snoring Evaluation</h3>
+                    <p>Assessment and non-invasive management of sleep apnea and snoring disorders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Doctors Section -->
+    <section id="doctors" class="doctors-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Specialists</h2>
+                <p>Dedicated experts serving the Hyderabad community with excellence</p>
+            </div>
+            <div class="doctors-grid">
+                <div class="doctor-card">
+                    <div class="doctor-img-container">
+                        <div class="doctor-img"><i class="fas fa-user-doctor"></i></div>
+                        <div class="doctor-summary">
+                            <p>Expert in non-surgical neuro-rehabilitation and chronic pain management with a patient-centric approach.</p>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Rajesh Kumar</h3>
+                        <div class="role">Consultant Neurosurgeon</div>
+                        <p class="doctor-short-desc">With over 15 years of experience in neurological care, Dr. Rajesh specializes in the non-surgical management of complex neurological conditions.</p>
+                        <div class="doctor-meta">
+                            <span><i class="fas fa-graduation-cap"></i> MBBS, MS, MCh</span>
+                            <span><i class="fas fa-clock"></i> 15+ Years</span>
+                        </div>
+                        <div class="doctor-actions">
+                            <a href="doctor-profile.html?id=rajesh" class="btn btn-outline">View Profile</a>
+                            <a href="javascript:void(0)" class="btn" onclick="openAppointmentModal()">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="doctor-card">
+                    <div class="doctor-img-container">
+                        <div class="doctor-img"><i class="fas fa-user-doctor"></i></div>
+                        <div class="doctor-summary">
+                            <p>Specialist in minimally invasive ENT procedures and comprehensive hearing health solutions.</p>
+                        </div>
+                    </div>
+                    <div class="doctor-info">
+                        <h3>Dr. Anitha Rao</h3>
+                        <div class="role">Consultant ENT Surgeon</div>
+                        <p class="doctor-short-desc">Dr. Anitha brings extensive expertise in ear, nose, and throat care, focusing on conservative and minimally invasive medical treatments.</p>
+                        <div class="doctor-meta">
+                            <span><i class="fas fa-graduation-cap"></i> MBBS, MS (ENT)</span>
+                            <span><i class="fas fa-clock"></i> 12+ Years</span>
+                        </div>
+                        <div class="doctor-actions">
+                            <a href="doctor-profile.html?id=anitha" class="btn btn-outline">View Profile</a>
+                            <a href="javascript:void(0)" class="btn" onclick="openAppointmentModal()">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>Patient Testimonials</h2>
+                <p>Hear from those who trusted us with their care</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>Dr. [Name] helped me manage my chronic migraines without any invasive procedures. The level of attention and care is truly remarkable. Highly recommended!</p>
+                    <div class="patient-name">Ramesh K.</div>
+                    <div class="patient-meta">Neurology Patient</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p>After struggling with sinus issues for years, Dr. [Name] provided a treatment plan that finally brought relief. The clinic is modern and the staff is very supportive.</p>
+                    <div class="patient-name">Priya S.</div>
+                    <div class="patient-meta">ENT Patient</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="stars">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+                    </div>
+                      <p>We visited for my father's dizziness and balance issues. The diagnosis was thorough and the therapy sessions have shown great improvement. Thank you, SIRVI!</p>
+                    <div class="patient-name">Ajay M.</div>
+                    <div class="patient-meta">Family Patient</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment Modal -->
+    <section class="appointment-section modal-overlay" id="book">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeAppointmentModal()" aria-label="Close"><i class="fas fa-times"></i></button>
+            <div class="container" style="padding: 40px 20px;">
+                <div class="section-title" style="margin-bottom: 30px;">
+                    <h2>Book an Appointment</h2>
+                    <p>Schedule your visit with our specialists in just a few steps</p>
+                </div>
+                <form class="appointment-form" id="appointmentForm" novalidate style="box-shadow: none; border: none; background: transparent; padding: 0;">
+                    <div class="success-banner" id="successBanner">
+                        <i class="fas fa-check-circle"></i> Your appointment request has been submitted successfully!
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name *</label>
+                            <input type="text" id="fullName" name="fullName" placeholder="Enter your full name">
+                            <div class="error-msg" id="error-fullName">Please enter a valid name (at least 3 letters).</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" placeholder="10-digit mobile number">
+                            <div class="error-msg" id="error-phone">Please enter a valid 10-digit phone number.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com">
+                            <div class="error-msg" id="error-email">Please enter a valid email address.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="appDate">Preferred Date *</label>
+                            <input type="date" id="appDate" name="appDate">
+                            <div class="error-msg" id="error-appDate">Please select a future date.</div>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="appTime">Preferred Time * <span class="hours-label">(Mon-Sat: 9AM-8PM &nbsp;|&nbsp; Sun: 10AM-2PM)</span></label>
+                            <select id="appTime" name="appTime" disabled>
+                                <option value="" disabled selected>Select date first to view slots</option>
+                            </select>
+                            <div class="working-hours-note" id="timeNote">Choose a date to see available 30-minute time slots.</div>
+                            <div class="error-msg" id="error-appTime">Please select a time.</div>
+                        </div>
+                        <div class="form-group">
+                            <label for="doctor">Preferred Doctor</label>
+                            <select id="doctor" name="doctor">
+                                <option value="" disabled selected>Select a doctor</option>
+                                <option value="neuro">Dr. [Husband Name] - Neurosurgeon</option>
+                                <option value="ent">Dr. [Wife Name] - ENT Surgeon</option>
+                                <option value="any">Any Available Doctor</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="symptoms">Symptoms / Reason for Visit *</label>
+                        <textarea id="symptoms" name="symptoms" maxlength="500" placeholder="Briefly describe your symptoms or reason for the visit..."></textarea>
+                        <div style="text-align: right; font-size: 0.8rem; color: var(--text-light); margin-top: 4px;">
+                            <span id="symptoms-count">0</span> / 500 characters
+                        </div>
+                        <div class="error-msg" id="error-symptoms">Please describe your symptoms (10-500 characters).</div>
+                    </div>
+
+                    <button type="submit" class="btn" style="width: 100%; padding: 14px; font-size: 1rem;">
+                        <i class="fas fa-paper-plane"></i> Request Appointment
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Address & Socials (Contact) -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Visit Us</h2>
+                <p>We are here to serve you. Reach out or visit our clinic in Hyderabad.</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <i class="fas fa-location-dot"></i>
+                    <h3>Address</h3>
+                     <p>SIRVI Neuro & ENT Center<br>
+                    8-2-601/J, 157, Road No. 10<br>
+                    Gouri Shankar Nagar Colony, Banjara Hills<br>
+                    Hyderabad, Telangana 500034</p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-phone"></i>
+                    <h3>Contact</h3>
+                    <p>
+                        <a href="tel:+914012345678">+91 40 1234 5678</a><br>
+                        <a href="tel:+919876543210">+91 98765 43210</a><br>
+                        <a href="mailto:care@cureclinic.in">care@cureclinic.in</a>
+                    </p>
+                </div>
+                <div class="contact-card">
+                    <i class="fas fa-clock"></i>
+                    <h3>Working Hours</h3>
+                    <p>Mon - Sat: 9:00 AM - 8:00 PM<br>
+                    Sunday: 10:00 AM - 2:00 PM<br>
+                    Emergency: 24/7</p>
+                </div>
+            </div>
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d121811.07543289468!2d78.33813543843694!3d17.43116016489954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb97302366c42f%3A0x60af9b4998beac1f!2sWalk%20In%20Clinics!5e0!3m2!1sen!2sin!4v1779580618590!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+            <div class="socials">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 SIRVI Neuro & ENT Center. All rights reserved. | Designed with care for Hyderabad.</p>
+        </div>
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
